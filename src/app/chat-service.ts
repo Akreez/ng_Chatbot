@@ -44,8 +44,8 @@ export class ChatService {
         const response = String(d?.response ?? "").trim()
 
         const ct = 
-        typeof d?.createTime?.toMillis === "function" ?
-        d.createTime.toMillis():Date.now()
+        typeof d?.createdTime?.toMillis === "function" ?
+        d.createdTime.toMillis():Date.now()
 
         if(prompt){
           out.push({role:'user', text:prompt,createdAt:ct})
